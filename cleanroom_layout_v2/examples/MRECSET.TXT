@@ -1,0 +1,6 @@
+TIME:11:15 2026/01/30
+VOR:0	//Voice control sensitivity (1-7), the larger the number, the more sensitive
+BIT:3	// Bit Rate Setting, 1 is 32K, 2 is 192K,3 is 512K,4 is 1536K
+GAIN:5	// Recording Sensitivity (1--7) The larger number is, the louder recording sound will be.
+PART:60	//Recording File Segmented Time (10--240 minutes). Example: 60.
+REC LED:0 // Recording led on/off(0-1), 0-off 1-on.                                                                                                                  
